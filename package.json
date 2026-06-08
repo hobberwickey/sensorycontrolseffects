@@ -1,0 +1,24 @@
+{
+  "name": "sensorycontrolseffects",
+  "version": "1.0.0",
+  "description": "Default Effects for Sensory Controls",
+  "keywords": [
+    "WebGL",
+    "Shaders"
+  ],
+  "homepage": "https://github.com/hobberwickey/sensorycontrolseffects#readme",
+  "bugs": {
+    "url": "https://github.com/hobberwickey/sensorycontrolseffects/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hobberwickey/sensorycontrolseffects.git"
+  },
+  "license": "ISC",
+  "author": "Joel Weber",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
